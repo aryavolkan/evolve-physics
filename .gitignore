@@ -6,6 +6,9 @@ Cargo.lock
 # Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
 *$py.class
 *.so
 .Python
