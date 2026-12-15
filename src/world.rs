@@ -236,7 +236,8 @@ impl World {
                     0.0,
                 ));
             } else {
-                self.collision_events.push(CollisionEvent::stopped(bh1, bh2));
+                self.collision_events
+                    .push(CollisionEvent::stopped(bh1, bh2));
             }
         }
     }
